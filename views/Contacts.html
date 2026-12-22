@@ -1,45 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="blue">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/styles.css">
+    <meta name="description" content="Na7aIV comms node — GitHub and email.">
+    <link rel="stylesheet" href="../css/styles.css?v=hacknet6">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%235fdc53' stroke-width='3'/%3E%3C/svg%3E">
     <title>Na7aIV: Contacts</title>
 </head>
 
-<body>
-    <div class="page-content">
-        <header class="header-flex">
-            <div class="title">
-                <h1>&lt; Na7aIV &gt;</h1>
-                <h3 id="datetime">Loading time...</h3>
-            </div>
-            <div>
-                <nav>
-                    <ul>
-                        <li><a href="../index.html">Home</a></li>
-                        <li><a href="About.html">Blog</a></li>
-                        <li><a href="Contacts.html">Contacts</a></li>
-                    </ul>
-                </nav>
-            </div>
+<body class="fallback" data-node="contacts" data-root="../">
+    <a class="skip-link" href="#payload">Skip to content</a>
+
+    <div class="fallback-shell" id="payload">
+        <header>
+            <h1>&lt; Na7aIV &gt;</h1>
+            <p id="datetime">Loading time...</p>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="About.html">Blog</a></li>
+                    <li><a href="Contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
         </header>
         <main>
-            <h2>Contacts</h2>
-            <section>
+            <article data-file="github.lnk" data-title="github.lnk" data-kind="lnk">
+                <h2>Contacts</h2>
                 <ul>
                     <li><a href="https://github.com/Na7aIV">GitHub</a></li>
+                </ul>
+            </article>
+            <article data-file="natan.mail" data-title="natan.mail" data-kind="mail">
+                <h3>Incoming message</h3>
+                <ul>
                     <li><a href="mailto:natan.bravi@ssseco.ch">E-mail</a></li>
                 </ul>
-            </section>
+            </article>
         </main>
         <footer>
             <p>&copy; 2025 Na7aIV</p>
         </footer>
     </div>
-    <script src="../js/main.js"></script>
-    <p class="hide">Wow you got a smol screen</p>
+
+    <script src="../js/main.js?v=hacknet6"></script>
 </body>
 
 </html>

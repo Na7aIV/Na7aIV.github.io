@@ -1,61 +1,62 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="blue">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="css/styles.css">
+    <meta name="description" content="Na7aIV personal node — Hacknet-style portfolio OS.">
+    <link rel="stylesheet" href="css/styles.css?v=hacknet6">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%235fdc53' stroke-width='3'/%3E%3C/svg%3E">
     <title>Na7aIV: Home</title>
 </head>
-<body>
-    <div class="page-content">
-        <header class="header-flex">
-            <div class="title">
-                <!-- <marquee behavior="scroll" direction="right">Here is some scrolling text... left to right!</marquee> -->
-                <h1>&lt; Na7aIV &gt;</h1>
-                <h3 id="datetime">Loading time...</h3>
-            </div>
-            <div>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="views/About.html">Blog</a></li>
-                        <li><a href="views/Contacts.html">Contacts</a></li>
-                    </ul>
-                </nav>
-            </div>
+
+<body class="fallback" data-node="home" data-root="">
+    <a class="skip-link" href="#payload">Skip to content</a>
+
+    <div class="fallback-shell" id="payload">
+        <header>
+            <h1>&lt; Na7aIV &gt;</h1>
+            <p id="datetime">Loading time...</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="views/About.html">Blog</a></li>
+                    <li><a href="views/Contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
         </header>
         <main>
-        <h2>Home</h2>
-            <section>
+            <article data-file="profile.txt" data-title="profile.txt" data-kind="txt">
+                <h2>Home</h2>
                 <p>This is my first personal web page. I am very excited about it! I hope you like it. <br>
-                     I am currently learning HTML, CSS, javascript, Java, MySQL, C#, PHP, MVC, datamodeling, UML, and more!
-                    </p>
-            </section>
-            <section>
+                    I am currently learning HTML, CSS, javascript, Java, MySQL, C#, PHP, MVC, datamodeling, UML, and more!
+                </p>
+            </article>
+            <article data-file="education.log" data-title="education.log" data-kind="log">
                 <h3>Educational path:</h3>
                 <ul>
                     <li>2016 - 2020: Electrician without diploma</li>
                     <li>2021 - 2024: Buisness school diploma</li>
                     <li>2024 - present: Practical bachelor's degree in computer science</li>
                 </ul>
-            </section>
-            <section>
+            </article>
+            <article data-file="hobbies.txt" data-title="hobbies.txt" data-kind="txt">
                 <h3>My hobbies</h3>
                 <p>I like investing my time by learning new things. Ranging from computer science to DIY crafts to
                     hiking
                     and camping in the mountains.</p>
-            </section>
-            <section>
+            </article>
+            <article data-file="aspiration.txt" data-title="aspiration.txt" data-kind="txt">
                 <h3>Aspiration</h3>
                 <p>My objective is to never stop learning. There is always something new to learn behind the corner!</p>
-            </section>
+            </article>
         </main>
         <footer>
             <p>&copy; 2025 Na7aIV</p>
         </footer>
     </div>
-    <script src="js/main.js"></script>
-    <p class="hide">Wow you got a smol screen! 🤏</p>
+
+    <script src="js/main.js?v=hacknet6"></script>
 </body>
+
 </html>

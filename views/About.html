@@ -1,73 +1,70 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="blue">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../css/styles.css">
+    <meta name="description" content="Na7aIV log server — site notes and changelog.">
+    <link rel="stylesheet" href="../css/styles.css?v=hacknet6">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23080808'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%235fdc53' stroke-width='3'/%3E%3C/svg%3E">
     <title>Na7aIV: Blog</title>
 </head>
 
-<body>
-    <div class="page-content">
-        <header class="header-flex">
-            <div class="title">
-                <h1>&lt; Na7aIV &gt;</h1>
-                <h3 id="datetime">Loading time...</h3>
-            </div>
-            <div>
-                <nav>
-                    <ul>
-                        <li><a href="../index.html">Home</a></li>
-                        <li><a href="About.html">Blog</a></li>
-                        <li><a href="Contacts.html">Contacts</a></li>
-                    </ul>
-                </nav>
-            </div>
+<body class="fallback" data-node="blog" data-root="../">
+    <a class="skip-link" href="#payload">Skip to content</a>
+
+    <div class="fallback-shell" id="payload">
+        <header>
+            <h1>&lt; Na7aIV &gt;</h1>
+            <p id="datetime">Loading time...</p>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="About.html">Blog</a></li>
+                    <li><a href="Contacts.html">Contacts</a></li>
+                </ul>
+            </nav>
         </header>
         <main>
-            <h2>Blog</h2>
-            <section>
-                <article>
-                    <h3>29/01/2025: My first blog post</h3>
-                    <ul>
-                        <li>
-                            <p>I worked on this folder.</p>
-                        </li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>27/01/2025: My second blog post</h3>
-                    <ul>
-                        <li>
-                            <p>I worked on this folder. Next to do, finishing touches on style.css.</p>
-                        </li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>09/02/2025: Posting this on GitHub pages.</h3>
-                    <ul>
-                        <li>
-                            <p>1.0 of the site published.</p>
-                        </li>
-                    </ul>
-                </article>
-                <article>
-                    <h3>07/12/2025: Minor adjustments, added a clock.</h3>
-                    <ul>
-                        <li>
-                            <p>Improved .css, added more media queries, added a clock with .js. </p>
-                        </li>
-                    </ul>
-                </article>
-            </section>
+            <article data-file="2025-01-29.first" data-title="2025-01-29.first" data-kind="log">
+                <h3>29/01/2025: My first blog post</h3>
+                <ul>
+                    <li>
+                        <p>I worked on this folder.</p>
+                    </li>
+                </ul>
+            </article>
+            <article data-file="2025-01-27.second" data-title="2025-01-27.second" data-kind="log">
+                <h3>27/01/2025: My second blog post</h3>
+                <ul>
+                    <li>
+                        <p>I worked on this folder. Next to do, finishing touches on style.css.</p>
+                    </li>
+                </ul>
+            </article>
+            <article data-file="2025-02-09.github" data-title="2025-02-09.github" data-kind="log">
+                <h3>09/02/2025: Posting this on GitHub pages.</h3>
+                <ul>
+                    <li>
+                        <p>1.0 of the site published.</p>
+                    </li>
+                </ul>
+            </article>
+            <article data-file="2025-12-07.clock" data-title="2025-12-07.clock" data-kind="log">
+                <h3>07/12/2025: Minor adjustments, added a clock.</h3>
+                <ul>
+                    <li>
+                        <p>Improved .css, added more media queries, added a clock with .js. </p>
+                    </li>
+                </ul>
+            </article>
         </main>
         <footer>
             <p>&copy; 2025 Na7aIV</p>
         </footer>
     </div>
-    <script src="../js/main.js"></script>
-    <p class="hide">Wow you got a smol screen! 🤏</p>
+
+    <script src="../js/main.js?v=hacknet6"></script>
 </body>
 
 </html>
